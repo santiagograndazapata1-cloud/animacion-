@@ -1,0 +1,1 @@
+-animacion de cuadro de izquierda a derecha
